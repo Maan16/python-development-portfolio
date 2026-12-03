@@ -1,3 +1,5 @@
+import abc
+
 course= 'learning python from scratch'
 
 print(course[0])
@@ -11,3 +13,4 @@ print(course[-1:-1])
 x=121
 y=11
 z=111
+abc=121
